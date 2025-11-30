@@ -1,8 +1,5 @@
 # Theme Customizer
 
-![Build](https://img.shields.io/badge/build-passing-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-blue)
-
 A lightweight, browser-based tool to visually customize and export web themes in real-time.
 
 ---
@@ -155,7 +152,7 @@ Kiro significantly reduced development time, cognitive load, and complexity. Dev
 
 ## 🔗 Live Demo & Repository
 
-- Live Project: [GitHub Pages Link](https://yourusername.github.io/theme-customizer/)  
-- GitHub Repo: [https://github.com/yourusername/theme-customizer](https://github.com/yourusername/theme-customizer)
+- Live Project: [https://yug-mistry.github.io/Theme-Generator/](https://yug-mistry.github.io/Theme-Generator/)
+- GitHub Repo: [https://github.com/yourusername/theme-customizer](https://github.com/Yug-Mistry/Theme-Generator)
 
 ---
