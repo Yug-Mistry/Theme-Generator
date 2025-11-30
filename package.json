@@ -1,0 +1,14 @@
+{
+  "name": "theme-customizer",
+  "version": "1.0.0",
+  "description": "A fully client-side web application for creating and customizing color themes",
+  "type": "module",
+  "scripts": {
+    "test": "vitest --run"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0",
+    "fast-check": "^3.15.0",
+    "jsdom": "^23.0.0"
+  }
+}

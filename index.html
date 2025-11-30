@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Customizer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ARIA live region for theme change announcements -->
+    <div
+        id="theme-status-message"
+        class="visually-hidden"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+    ></div>
+
+    <div class="container">
+        <header>
+            <h1>Theme Customizer</h1>
+            <p>Create, customize, and preview color themes in real-time</p>
+        </header>
+
+        <!-- Controls Section -->
+        <section id="controls-section" class="controls-section" aria-label="Theme Controls">
+            <h2>Controls</h2>
+
+            <div class="color-controls">
+                <div class="color-input-group">
+                    <label for="color-primary">
+                        Primary Color
+                        <span class="color-description">Main brand color</span>
+                    </label>
+                    <input 
+                        type="color" 
+                        id="color-primary" 
+                        value="#3b82f6"
+                        aria-label="Primary color picker"
+                    >
+                </div>
+
+                <div class="color-input-group">
+                    <label for="color-secondary">
+                        Secondary Color
+                        <span class="color-description">Accent color</span>
+                    </label>
+                    <input 
+                        type="color" 
+                        id="color-secondary" 
+                        value="#8b5cf6"
+                        aria-label="Secondary color picker"
+                    >
+                </div>
+
+                <div class="color-input-group">
+                    <label for="color-background">
+                        Background Color
+                        <span class="color-description">Main background</span>
+                    </label>
+                    <input 
+                        type="color" 
+                        id="color-background" 
+                        value="#ffffff"
+                        aria-label="Background color picker"
+                    >
+                </div>
+
+                <div class="color-input-group">
+                    <label for="color-text">
+                        Text Color
+                        <span class="color-description">Primary text</span>
+                    </label>
+                    <input 
+                        type="color" 
+                        id="color-text" 
+                        value="#1f2937"
+                        aria-label="Text color picker"
+                    >
+                </div>
+
+                <div class="color-input-group">
+                    <label for="color-surface">
+                        Surface Color
+                        <span class="color-description">Card backgrounds</span>
+                    </label>
+                    <input 
+                        type="color" 
+                        id="color-surface" 
+                        value="#f3f4f6"
+                        aria-label="Surface color picker"
+                    >
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button
+                    type="button"
+                    id="btn-random-theme"
+                    class="btn btn-primary"
+                    aria-label="Generate random theme"
+                >
+                    Generate Random Theme
+                </button>
+                <button
+                    type="button"
+                    id="btn-gradient-theme"
+                    class="btn btn-secondary"
+                    aria-label="Generate gradient theme"
+                >
+                    Generate Gradient Theme
+                </button>
+                <button
+                    type="button"
+                    id="btn-toggle-theme"
+                    class="btn btn-outline"
+                    aria-label="Toggle between light and dark theme"
+                >
+                    Toggle Light/Dark Theme
+                </button>
+            </div>
+        </section>
+
+        <!-- Preview Section -->
+        <section class="preview-section" aria-label="Theme Preview">
+            <h2>Preview</h2>
+
+            <!-- Navigation Bar -->
+            <nav class="preview-navbar" aria-label="Preview navigation">
+                <div class="navbar-brand">Brand</div>
+                <ul class="navbar-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Buttons -->
+            <div class="preview-buttons">
+                <button type="button" class="btn btn-primary">Primary Button</button>
+                <button type="button" class="btn btn-secondary">Secondary Button</button>
+                <button type="button" class="btn btn-outline">Outline Button</button>
+            </div>
+
+            <!-- Cards -->
+            <div class="preview-cards">
+                <article class="card">
+                    <header class="card-header">
+                        <h3>Card Title</h3>
+                    </header>
+                    <div class="card-content">
+                        <p>This is a sample card component showing how your theme colors apply to card elements. Cards are commonly used for displaying grouped content.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <header class="card-header">
+                        <h3>Another Card</h3>
+                    </header>
+                    <div class="card-content">
+                        <p>Multiple cards help you see how the theme maintains consistency across repeated elements.</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Text Elements -->
+            <div class="preview-text">
+                <h1>Heading 1</h1>
+                <h2>Heading 2</h2>
+                <h3>Heading 3</h3>
+                <p>This is a paragraph of text. It demonstrates how your chosen text color appears against the background color. Proper contrast is essential for readability.</p>
+                <p><strong>Bold text</strong> and <em>italic text</em> should also be clearly visible with your theme.</p>
+            </div>
+
+            <!-- Form Elements -->
+            <div class="preview-form">
+                <form aria-label="Preview form">
+                    <div class="form-group">
+                        <label for="preview-input">Text Input</label>
+                        <input 
+                            type="text" 
+                            id="preview-input" 
+                            placeholder="Enter some text"
+                            aria-label="Sample text input"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="preview-email">Email Input</label>
+                        <input 
+                            type="email" 
+                            id="preview-email" 
+                            placeholder="email@example.com"
+                            aria-label="Sample email input"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="preview-textarea">Textarea</label>
+                        <textarea 
+                            id="preview-textarea" 
+                            rows="3" 
+                            placeholder="Enter multiple lines of text"
+                            aria-label="Sample textarea"
+                        ></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="preview-select">Select Dropdown</label>
+                        <select id="preview-select" aria-label="Sample select dropdown">
+                            <option>Option 1</option>
+                            <option>Option 2</option>
+                            <option>Option 3</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Submit Form</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Export Section -->
+        <section class="export-section" aria-label="CSS Export">
+            <h2>Export CSS</h2>
+            <p>Copy the generated CSS variables to use in your project</p>
+
+            <div class="css-options">
+                <label class="toggle-label">
+                    <input 
+                        type="checkbox" 
+                        id="css-theme-toggle" 
+                        aria-label="Include dark theme CSS"
+                    >
+                    <span class="toggle-text">Include Dark Theme</span>
+                </label>
+            </div>
+
+            <div class="css-output-container">
+                <pre id="css-output"><code>:root {
+  --color-primary: #3b82f6;
+  --color-secondary: #8b5cf6;
+  --color-background: #ffffff;
+  --color-text: #1f2937;
+  --color-surface: #f3f4f6;
+}</code></pre>
+            </div>
+
+            <button
+                type="button"
+                id="btn-copy-css"
+                class="btn btn-primary"
+                aria-label="Copy CSS to clipboard"
+            >
+                Copy to Clipboard
+            </button>
+
+            <div
+                id="copy-message"
+                class="copy-message"
+                role="status"
+                aria-live="polite"
+                aria-atomic="true"
+            ></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
